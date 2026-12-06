@@ -117,4 +117,44 @@ window.addEventListener("load", function () {
   } else {
     revealItems.forEach(function (el) { el.classList.add("active"); });
   }
+
+  // ===== Booking form (sends through the Cloudflare Worker) =====
+  var bookingForm = document.getElementById("bookingForm");
+  var formStatus = document.getElementById("formStatus");
+
+  if (bookingForm && formStatus) {
+    var submitBtn = bookingForm.querySelector("button[type='submit']");
+
+    bookingForm.addEventListener("submit", async function (e) {
+      e.preventDefault();
+      if (submitBtn && submitBtn.disabled) return;
+
+      formStatus.textContent = "Sending...";
+      if (submitBtn) submitBtn.disabled = true;
+
+      var f = Object.fromEntries(new FormData(bookingForm));
+      var data = {
+        name: f.name,
+        contact: f.email + " | WhatsApp: " + f.whatsapp,
+        package: f.package,
+        details: f.message,
+        website: f["bot-field"]
+      };
+
+      try {
+        var res = await fetch("https://booking-form.hassanmustapha216000.workers.dev", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(data)
+        });
+        if (!res.ok) throw new Error("failed");
+        bookingForm.reset();
+        formStatus.textContent = "Thank you! I will reach out within a few hours.";
+      } catch (err) {
+        formStatus.textContent = "Something went wrong. Please try again or message me on LinkedIn.";
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+  }
 });
