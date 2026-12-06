@@ -4,12 +4,21 @@ window.addEventListener("load", function () {
   var closeBtn = document.getElementById("closeBtn");
   var overlay = document.getElementById("menuOverlay");
 
+  if (!overlay) {
+    overlay = document.createElement("div");
+    overlay.id = "menuOverlay";
+    overlay.className = "menu-overlay";
+    overlay.setAttribute("aria-hidden", "true");
+    document.body.appendChild(overlay);
+  }
+
   function openMenu() {
     if (!menu) return;
     menu.classList.add("open");
-    if (overlay) overlay.classList.add("open");
+    overlay.classList.add("open");
     document.body.classList.add("menu-open");
     menu.setAttribute("aria-hidden", "false");
+    overlay.setAttribute("aria-hidden", "false");
     if (menuBtn) menuBtn.setAttribute("aria-expanded", "true");
     if (closeBtn) closeBtn.focus();
   }
@@ -17,9 +26,10 @@ window.addEventListener("load", function () {
   function closeMenu() {
     if (!menu) return;
     menu.classList.remove("open");
-    if (overlay) overlay.classList.remove("open");
+    overlay.classList.remove("open");
     document.body.classList.remove("menu-open");
     menu.setAttribute("aria-hidden", "true");
+    overlay.setAttribute("aria-hidden", "true");
     if (menuBtn) {
       menuBtn.setAttribute("aria-expanded", "false");
       menuBtn.focus();
@@ -34,7 +44,7 @@ window.addEventListener("load", function () {
   }
 
   if (closeBtn) closeBtn.addEventListener("click", closeMenu);
-  if (overlay) overlay.addEventListener("click", closeMenu);
+  overlay.addEventListener("click", closeMenu);
 
   if (menu) {
     menu.querySelectorAll("a").forEach(function (link) {
@@ -70,13 +80,8 @@ window.addEventListener("load", function () {
     var pageHeight = Math.max(document.body.scrollHeight, document.documentElement.scrollHeight);
     var windowHeight = window.innerHeight || document.documentElement.clientHeight;
 
-    if (scrollTopBtn) {
-      scrollTopBtn.classList.toggle("show", scrollPos > 200);
-    }
-
-    if (scrollDownBtn) {
-      scrollDownBtn.classList.toggle("hide", scrollPos + windowHeight >= pageHeight - 50);
-    }
+    if (scrollTopBtn) scrollTopBtn.classList.toggle("show", scrollPos > 200);
+    if (scrollDownBtn) scrollDownBtn.classList.toggle("hide", scrollPos + windowHeight >= pageHeight - 50);
   }
 
   window.addEventListener("scroll", checkScroll);
