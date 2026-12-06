@@ -119,17 +119,45 @@ window.addEventListener("load", function () {
   }
 
   // ===== Booking form (sends through the Cloudflare Worker) =====
+    // ===== Popup message =====
+  var popup = document.createElement("div");
+  popup.className = "popup-backdrop";
+  popup.innerHTML =
+    '<div class="popup-box" role="dialog" aria-live="polite">' +
+    '<button type="button" class="popup-close" aria-label="Close">&times;</button>' +
+    '<p class="popup-text"></p></div>';
+  document.body.appendChild(popup);
+
+  var popupBox = popup.querySelector(".popup-box");
+  var popupText = popup.querySelector(".popup-text");
+
+  function showPopup(message, isError) {
+    popupText.textContent = message;
+    popupBox.classList.toggle("error", !!isError);
+    popup.classList.add("show");
+  }
+
+  function hidePopup() {
+    popup.classList.remove("show");
+  }
+
+  popup.addEventListener("click", hidePopup);
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") hidePopup();
+  });
+
+  // ===== Booking form (sends through the Cloudflare Worker) =====
   var bookingForm = document.getElementById("bookingForm");
   var formStatus = document.getElementById("formStatus");
 
-  if (bookingForm && formStatus) {
+  if (bookingForm) {
     var submitBtn = bookingForm.querySelector("button[type='submit']");
 
     bookingForm.addEventListener("submit", async function (e) {
       e.preventDefault();
       if (submitBtn && submitBtn.disabled) return;
 
-      formStatus.textContent = "Sending...";
+      if (formStatus) formStatus.textContent = "Sending...";
       if (submitBtn) submitBtn.disabled = true;
 
       var f = Object.fromEntries(new FormData(bookingForm));
@@ -149,9 +177,11 @@ window.addEventListener("load", function () {
         });
         if (!res.ok) throw new Error("failed");
         bookingForm.reset();
-        formStatus.textContent = "Thank you! I will reach out within a few hours.";
+        if (formStatus) formStatus.textContent = "";
+        showPopup("Your form has been submitted. Hassan will reach out to you soon.");
       } catch (err) {
-        formStatus.textContent = "Something went wrong. Please try again or message me on LinkedIn.";
+        if (formStatus) formStatus.textContent = "";
+        showPopup("Something went wrong. Please try again or message me on LinkedIn.", true);
       } finally {
         if (submitBtn) submitBtn.disabled = false;
       }
