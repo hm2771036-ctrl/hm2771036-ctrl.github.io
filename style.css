@@ -924,3 +924,63 @@ body > header.wrap nav {
     padding: 12px 14px;
   }
 }
+
+.popup-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.25s ease, visibility 0.25s;
+  z-index: 1000;
+}
+
+.popup-backdrop.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+.popup-box {
+  position: relative;
+  width: 100%;
+  max-width: 320px;
+  background: #ffffff;
+  border-top: 4px solid #9303C5;
+  border-radius: 16px;
+  padding: 30px 24px 24px;
+  text-align: center;
+  box-shadow: 0 8px 32px rgba(147, 3, 197, 0.5);
+  transform: translateY(40px);
+  transition: transform 0.3s ease;
+}
+
+.popup-backdrop.show .popup-box {
+  transform: translateY(0);
+}
+
+.popup-box.error {
+  border-top-color: #d93025;
+}
+
+.popup-close {
+  position: absolute;
+  top: 6px;
+  right: 12px;
+  background: none;
+  border: none;
+  font-size: 28px;
+  line-height: 1;
+  cursor: pointer;
+  color: #78217C;
+}
+
+.popup-text {
+  margin: 0;
+  font-size: 1rem;
+  line-height: 1.5;
+  color: #2A0A2B;
+}
