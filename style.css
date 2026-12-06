@@ -889,3 +889,34 @@ tr.popular-row td {
     font-size: 0.85rem;
   }
   }
+/* Sticky navbar */
+body > header.wrap {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 14px max(20px, calc((100% - 900px) / 2));
+  background: rgba(42, 10, 43, 0.92);
+  border-bottom: 1px solid rgba(222, 171, 224, 0.18);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  box-shadow: 0 8px 24px rgba(2, 6, 14, 0.18);
+}
+
+body > header.wrap nav {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Keep the open menu above the sticky navbar */
+.side-menu {
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+  body > header.wrap {
+    padding: 12px 14px;
+  }
+}
