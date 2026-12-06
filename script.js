@@ -163,11 +163,12 @@ window.addEventListener("load", function () {
       var f = Object.fromEntries(new FormData(bookingForm));
       var data = {
         name: f.name,
+        email: f.email,
         contact: f.email + " | WhatsApp: " + f.whatsapp,
         package: f.package,
         details: f.message,
         website: f["bot-field"]
-          email: f.email,
+          
       };
 
       try {
