@@ -1,3 +1,6 @@
+/* Load the complete original stylesheet from the commit before the navbar change. */
+@import url("https://raw.githubusercontent.com/hm2771036-ctrl/hm2771036-ctrl.github.io/67fb73667a85cbc2e145302e50b58a8ea12e08a9/style.css");
+
 /* Sticky, translucent navigation header */
 body > header.wrap {
   position: sticky;
