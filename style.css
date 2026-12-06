@@ -19,7 +19,7 @@ body {
   line-height: 1.6;
   color: #F8E6F9;
   background: linear-gradient(160deg, #02060E 0%, #4D1250 60%, #9303C5 100%);
-  background-attachment: fixed;
+  
 }
 
 /* Subtle Ambient Background Glow */
