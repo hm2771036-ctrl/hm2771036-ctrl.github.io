@@ -223,14 +223,13 @@
     </section>
 <hr>
 <br>
-    <!-- Working Order Form (Connected to Netlify Forms) -->
+    <!-- Order Form (sends through Cloudflare Worker) -->
     <section id="book" class="wrap">
       <h2 class="form-title">Start Your Career Upgrade</h2>
       <p class="clients-sub">Submit your details below and I will reach out within a few hours.</p>
 
-      <form name="career-booking" method="POST" data-netlify="true" netlify-honeypot="bot-field">
-        <input type="hidden" name="form-name" value="career-booking">
-        <p hidden><label>Don’t fill this out: <input name="bot-field"></label></p>
+      <form id="bookingForm">
+        <p hidden><label>Don’t fill this out: <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
 
         <label for="fullName">Full Name</label>
         <input type="text" id="fullName" name="name" placeholder="e.g., Amina Bello" required>
@@ -253,11 +252,10 @@
         <textarea id="message" name="message" rows="4" placeholder="Tell me the role(s) you're applying for or share any specific requests..."></textarea>
 
         <button type="submit">Submit Booking Request</button>
+        <p id="formStatus"></p>
       </form>
     </section>
-
-<hr>
-<br>
+    
 <br>
     <!-- Contact Section -->
     <section id="contact" class="wrap contact-section">
