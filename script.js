@@ -167,6 +167,7 @@ window.addEventListener("load", function () {
         package: f.package,
         details: f.message,
         website: f["bot-field"]
+          email: f.email,
       };
 
       try {
