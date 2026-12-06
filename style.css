@@ -43,7 +43,7 @@ body::before {
   overflow: hidden;
   white-space: nowrap;
   top:0;
-margin-top:0;
+margin-top:20px;
   margin-bottom:20px;
 }
 
