@@ -559,19 +559,20 @@
 
   // Ask the Worker to speak a fixed sentence (used for the call greeting). Returns base64 mp3 or null.
   async function fetchTtsAudio(text) {
+    const controller = new AbortController();
+    const timeoutId = setTimeout(() => controller.abort(), 6000);
     try {
       const fd = new FormData();
       fd.append("message", text);
       fd.append("mode", "tts");
-      const res = await Promise.race([
-        fetch(WORKER_URL, { method: "POST", body: fd }),
-        new Promise((_, rej) => setTimeout(() => rej(new Error("timeout")), 6000)),
-      ]);
+      const res = await fetch(WORKER_URL, { method: "POST", body: fd, signal: controller.signal });
       if (!res.ok) return null;
       const data = await res.json();
       return data.audio || null;
     } catch (e) {
       return null;
+    } finally {
+      clearTimeout(timeoutId);
     }
   }
 
@@ -1034,12 +1035,10 @@
     callAiText.textContent = greeting;
     logBubble("bot", greeting);
     addMessage(escapeHtml(greeting), "bot");
-    (greetingAudioP || fetchTtsAudio(greeting))
-      .then((audio) => audio || fetchTtsAudio(greeting))
-      .then((audio) => {
-        if (!callActive) return;
-        speak(greeting, () => { listen(); }, audio);
-      });
+    (greetingAudioP || fetchTtsAudio(greeting)).then((audio) => {
+      if (!callActive) return;
+      speak(greeting, () => { listen(); }, audio);
+    });
   }
 
   function endVoiceCall() {
