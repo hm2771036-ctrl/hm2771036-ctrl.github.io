@@ -237,6 +237,74 @@ nav {
 .why-choose .card p {
   color: #26301A;
 }
+/* CV Transformation Showcase */
+.cv-showcase {
+  background: #F7FAF3;
+  border-radius: 18px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.compare-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.compare-card {
+  padding: 25px;
+  border-radius: 14px;
+  min-height: 170px;
+}
+
+.before-card {
+  background: #FFF9F7;
+  border: 1px solid #E7C9C1;
+}
+
+.after-card {
+  background: #F1F7EA;
+  border: 1px solid #98A77C;
+}
+
+.badge-before,
+.badge-after {
+  display: inline-block;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.badge-before {
+  background: #FBE9E6;
+  color: #963F32;
+}
+
+.badge-after {
+  background: #E7F5DC;
+  color: #3F4B2B;
+}
+
+.compare-card p {
+  color: #26301A;
+  margin: 0;
+}
+
+.sample-disclaimer {
+  text-align: center;
+  color: #536044;
+  font-size: 0.85rem;
+  margin-top: 18px;
+}
+
+.center-action {
+  text-align: center;
+  margin-top: 22px;
+}
+
+
 
 /* Hero Section */
 .hero {
