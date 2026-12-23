@@ -173,6 +173,10 @@
     }
     .blog-card-top h2 { margin: 14px 0 0; color: white; font-size: 20px; line-height: 1.45; }
     .blog-card-body { padding: 24px; }
+    .blog-card[data-category="resume"] .blog-card-body { background: #F7FAF3; }
+    .blog-card[data-category="linkedin"] .blog-card-body { background: #F1F5EC; }
+    .blog-card[data-category="job-search"] .blog-card-body { background: #FAF7ED; }
+    .blog-card[data-category="career"] .blog-card-body { background: #F4F6F0; }
     .blog-meta {
       display: flex;
       justify-content: space-between;
@@ -203,8 +207,9 @@
       scroll-margin-top: 25px;
       border: 1px solid var(--border);
       border-radius: 16px;
-      background: white;
+      background: #F7FAF3;
     }
+    .full-article:nth-of-type(even) { background: #FAF7ED; }
     .full-article h2 { margin: 12px 0; color: var(--green); font-size: 24px; line-height: 1.4; }
     .full-article h3 { margin: 25px 0 10px; color: var(--green); font-size: 18px; }
     .full-article p, .full-article li { color: #59634F; font-size: 15px; line-height: 1.85; }
