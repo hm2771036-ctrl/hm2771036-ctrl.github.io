@@ -573,6 +573,10 @@ section.faq,
   padding: 28px 18px;
   background: #3F4B2B ;
 }
+.faq-title{
+  color:white;
+  font-size:1.6px;
+}
 
 .faq-item {
   background: #FFFFFF;
