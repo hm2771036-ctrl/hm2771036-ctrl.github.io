@@ -1594,3 +1594,57 @@ body > header.wrap nav {
     box-shadow: 0 0 15px rgba(214, 182, 93, 0.5);
   }
 }
+
+/* Career Tips and Resources */
+.career-resources {
+  margin-top: 25px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  background: #F7FAF3;
+}
+
+.career-resources .grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.resource-card {
+  border: 1px solid #CFE1B9;
+  background: #FFFFFF;
+}
+
+.resource-number {
+  margin-bottom: 10px;
+  color: #98A77C;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.resource-link {
+  display: inline-block;
+  margin-top: 15px;
+  color: #3F4B2B;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.resource-link:hover {
+  color: #98A77C;
+  text-decoration: underline;
+}
+
+.resource-link:focus-visible {
+  outline: 3px solid #D6B65D;
+  outline-offset: 3px;
+}
+
+@media (max-width: 900px) {
+  .career-resources .grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .career-resources .grid {
+    grid-template-columns: 1fr;
+  }
+}
