@@ -173,6 +173,46 @@ nav {
   background: #3F4B2B;
 }
 
+
+/* Who I Help Section */
+.who-i-help {
+  background: #F7FAF3;
+  border-radius: 18px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.section-intro {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 25px;
+}
+
+.section-label {
+  display: inline-block;
+  color: #3F4B2B;
+  font-size: 0.78rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 8px;
+}
+
+.feature-icon {
+  display: inline-block;
+  background: #E7F5DC;
+  color: #3F4B2B;
+  padding: 10px 13px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-bottom: 12px;
+}
+
+.who-i-help .card {
+  background: #FFFFFF;
+  border: 1px solid rgba(152, 167, 124, 0.5);
+}
+
+
 /* Hero Section */
 .hero {
   text-align: center;
