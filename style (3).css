@@ -24,7 +24,7 @@ body {
   
 }
 hr {
-  border: 0;
+  border: 1;
   height: 1px;
   background: rgba(255, 255, 255, 0.16);
   max-width: min(920px, calc(100% - 2rem));
