@@ -1562,3 +1562,35 @@ body > header.wrap nav {
     width: 100%;
   }
 }
+
+/* Global repeating gold glow for the selected card */
+.card.is-active,
+.service-card.is-active {
+  border-color: #D6B65D !important;
+  animation: goldGlowPulse 1.8s ease-in-out infinite;
+}
+
+@keyframes goldGlowPulse {
+  0%,
+  100% {
+    box-shadow:
+      0 0 0 2px rgba(214, 182, 93, 0.2),
+      0 0 10px rgba(214, 182, 93, 0.25),
+      0 0 18px rgba(214, 182, 93, 0.12);
+  }
+
+  50% {
+    box-shadow:
+      0 0 0 3px rgba(214, 182, 93, 0.45),
+      0 0 20px rgba(214, 182, 93, 0.65),
+      0 0 35px rgba(214, 182, 93, 0.35);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card.is-active,
+  .service-card.is-active {
+    animation: none;
+    box-shadow: 0 0 15px rgba(214, 182, 93, 0.5);
+  }
+}

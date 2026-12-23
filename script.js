@@ -72,6 +72,14 @@ window.addEventListener("load", function () {
     });
   });
 
+  document.addEventListener("click", function (event) {
+    var selectedCard = event.target.closest(".card, .service-card");
+    document.querySelectorAll(".card.is-active, .service-card.is-active").forEach(function (card) {
+      card.classList.remove("is-active");
+    });
+    if (selectedCard) selectedCard.classList.add("is-active");
+  });
+
   var scrollTopBtn = document.getElementById("scrollTopBtn");
   var scrollDownBtn = document.getElementById("scrollDownBtn");
 
