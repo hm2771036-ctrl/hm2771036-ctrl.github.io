@@ -1167,6 +1167,11 @@ body > header.wrap nav {
   line-height: 1.7;
 }
 
+.linkedin-showcase .section-title,
+.linkedin-showcase .clients-sub {
+  color: #fff;
+}
+
 /* Smooth Card Hover */
 .new-section .card {
   transition: transform 0.3s ease, box-shadow 0.3s ease;
