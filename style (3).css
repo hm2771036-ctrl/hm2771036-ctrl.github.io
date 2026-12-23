@@ -303,7 +303,27 @@ nav {
   text-align: center;
   margin-top: 22px;
 }
+/* LinkedIn Showcase */
+.linkedin-showcase {
+  background: #CFE1B9;
+  border-radius: 18px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
 
+.linkedin-showcase .card {
+  background: #FFFFFF;
+  border: 1px solid rgba(63, 75, 43, 0.2);
+}
+
+.linkedin-showcase .card h3 {
+  color: #3F4B2B;
+  margin-top: 0;
+}
+
+.linkedin-showcase .card p {
+  color: #26301A;
+}
 
 
 /* Hero Section */
@@ -1128,7 +1148,57 @@ body > header.wrap nav {
   line-height: 1.5;
   color: #26301A;
 }
+/* New Sections - General Styling */
+.new-section {
+  padding: 35px 25px;
+  box-sizing: border-box;
+}
 
+.new-section .section-title {
+  color: #26301A;
+}
+
+.new-section .clients-sub {
+  color: #3F4B2B;
+  line-height: 1.7;
+}
+
+/* Smooth Card Hover */
+.new-section .card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.new-section .card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(63, 75, 43, 0.18);
+}
+
+/* Tablet and Mobile */
+@media (max-width: 600px) {
+
+  .new-section {
+    padding: 25px 16px;
+    margin-top: 18px;
+    margin-bottom: 18px;
+  }
+
+  .compare-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .compare-card {
+    min-height: auto;
+  }
+
+  .section-label {
+    font-size: 0.7rem;
+  }
+
+  .center-action .btn {
+    width: 100%;
+  }
+
+}
 
 /* ===== Desktop layout (screens 900px and wider) ===== */
 @media (min-width: 900px) {
