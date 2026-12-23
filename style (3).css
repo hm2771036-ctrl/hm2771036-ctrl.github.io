@@ -1467,3 +1467,98 @@ body > header.wrap nav {
     min-height: 0;
   }
 }
+
+/* Final Career Call-to-Action */
+.final-cta {
+  margin-top: 30px;
+  margin-bottom: 30px;
+  padding: 50px 25px;
+  border-radius: 18px;
+  background: #3F4B2B;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 750px;
+  margin: 0 auto;
+}
+
+.cta-label {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #CFE1B9;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.final-cta h2 {
+  margin-bottom: 15px;
+  color: #FFFFFF;
+  font-size: 2rem;
+}
+
+.final-cta p {
+  color: #F0F4E9;
+  line-height: 1.7;
+}
+
+.cta-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.cta-primary,
+.cta-secondary {
+  display: inline-block;
+  padding: 13px 22px;
+  border-radius: 8px;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+.cta-primary {
+  background: #CFE1B9;
+  color: #26301A;
+}
+
+.cta-primary:hover {
+  background: #FFFFFF;
+  color: #26301A;
+}
+
+.cta-secondary {
+  border: 1px solid #CFE1B9;
+  color: #FFFFFF;
+}
+
+.cta-secondary:hover {
+  background: #98A77C;
+  color: #26301A;
+}
+
+.cta-primary:focus-visible,
+.cta-secondary:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 3px;
+}
+
+@media (max-width: 600px) {
+  .final-cta h2 {
+    font-size: 1.5rem;
+  }
+
+  .cta-buttons {
+    flex-direction: column;
+  }
+
+  .cta-buttons a {
+    box-sizing: border-box;
+    width: 100%;
+  }
+}
