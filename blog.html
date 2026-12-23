@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore practical CV writing, LinkedIn optimization, job search and career development advice from BrandMyCareer.">
+  <title>Career Insights &amp; Resources | BrandMyCareer</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%233F4B2B'/%3E%3Crect x='2' y='2' width='60' height='60' rx='14' fill='none' stroke='%23B89A45' stroke-width='4'/%3E%3Ctext x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-weight='bold' font-size='21' fill='%23FFFFFF'%3EBMC%3C/text%3E%3C/svg%3E">
+  <style>
+    :root {
+      --green: #3F4B2B;
+      --green-light: #E7F5DC;
+      --green-soft: #F7FAF3;
+      --olive: #65734C;
+      --gold: #B89A45;
+      --gold-light: #F5F0DF;
+      --white: #FFFFFF;
+      --text: #26301A;
+      --muted: #68715F;
+      --border: #E2E7DA;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--green-soft);
+      color: var(--text);
+      font-family: Arial, sans-serif;
+    }
+    a { text-decoration: none; }
+    .blog-container { width: min(1120px, 92%); margin: auto; }
+    .blog-header {
+      background: var(--white);
+      border-bottom: 1px solid var(--border);
+      padding: 17px 0;
+    }
+    .blog-nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .blog-brand { color: var(--green); font-size: 21px; font-weight: 800; }
+    .blog-nav a.back-home { color: var(--green); font-weight: 700; font-size: 14px; }
+    .blog-hero {
+      max-width: 780px;
+      margin: auto;
+      padding: 75px 15px 45px;
+      text-align: center;
+    }
+    .blog-label {
+      display: inline-block;
+      padding: 10px 21px;
+      border: 1px solid #E6D9AD;
+      border-radius: 30px;
+      background: var(--gold-light);
+      color: var(--gold);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 2px;
+    }
+    .blog-hero h1 {
+      margin: 22px 0 15px;
+      color: var(--green);
+      font-size: clamp(30px, 5vw, 48px);
+      line-height: 1.2;
+    }
+    .blog-hero h1 span { color: var(--gold); }
+    .blog-hero p { margin: 0; color: var(--muted); font-size: 17px; line-height: 1.8; }
+    .blog-line {
+      width: 80px;
+      height: 5px;
+      margin: 25px auto 0;
+      border-radius: 10px;
+      background: linear-gradient(90deg, var(--gold), #E7D9A8);
+    }
+    .blog-tools { margin: 15px auto 35px; }
+    .blog-filters { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .blog-filter {
+      padding: 11px 17px;
+      border: 1px solid #DED6B8;
+      border-radius: 30px;
+      background: white;
+      color: var(--green);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .blog-filter:hover, .blog-filter.active {
+      border-color: var(--green);
+      background: var(--green);
+      color: white;
+    }
+    .blog-search {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: 550px;
+      height: 53px;
+      padding: 0 18px;
+      border: 1px solid #DED6B8;
+      border-radius: 35px;
+      background: white;
+    }
+    .blog-search span { color: var(--gold); font-size: 22px; }
+    .blog-search input {
+      width: 100%;
+      border: 0;
+      outline: 0;
+      background: transparent;
+      color: var(--text);
+      font-size: 15px;
+    }
+    .blog-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      padding-bottom: 60px;
+    }
+    .blog-card {
+      overflow: hidden;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      background: white;
+      box-shadow: 0 5px 18px rgba(63, 75, 43, 0.07);
+      transition: transform 0.3s ease;
+    }
+    .blog-card:hover { transform: translateY(-4px); }
+    .blog-card.selected {
+      border-color: #D6B65D;
+      animation: goldGlowPulse 1.8s ease-in-out infinite;
+    }
+    @keyframes goldGlowPulse {
+      0%, 100% {
+        box-shadow: 0 0 0 2px rgba(214, 182, 93, 0.20),
+                    0 0 10px rgba(214, 182, 93, 0.25),
+                    0 0 18px rgba(214, 182, 93, 0.12);
+      }
+      50% {
+        box-shadow: 0 0 0 3px rgba(214, 182, 93, 0.45),
+                    0 0 20px rgba(214, 182, 93, 0.65),
+                    0 0 35px rgba(214, 182, 93, 0.35);
+      }
+    }
+    .blog-card-top {
+      display: flex;
+      min-height: 175px;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 25px;
+      background: var(--green);
+      color: white;
+    }
+    .blog-card:nth-child(2) .blog-card-top { background: #526B47; }
+    .blog-card:nth-child(3) .blog-card-top { background: #65734C; }
+    .blog-card:nth-child(4) .blog-card-top { background: #76633B; }
+    .blog-card:nth-child(5) .blog-card-top { background: #4C6045; }
+    .blog-card:nth-child(6) .blog-card-top { background: #59644A; }
+    .blog-category {
+      align-self: flex-start;
+      padding: 7px 11px;
+      border: 1px solid rgba(229, 203, 131, 0.3);
+      border-radius: 20px;
+      background: rgba(197, 167, 93, 0.2);
+      color: #E5CB83;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1px;
+    }
+    .blog-card-top h2 { margin: 14px 0 0; color: white; font-size: 20px; line-height: 1.45; }
+    .blog-card-body { padding: 24px; }
+    .blog-meta {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+      color: #818879;
+      font-size: 12px;
+    }
+    .blog-card-body p { margin-bottom: 20px; color: var(--muted); font-size: 14px; line-height: 1.8; }
+    .read-article {
+      display: inline-block;
+      padding: 11px 16px;
+      border: 1.5px solid var(--gold);
+      border-radius: 8px;
+      color: #A18435;
+      font-size: 13px;
+      font-weight: 700;
+      transition: 0.3s;
+    }
+    .read-article:hover { border-color: var(--green); background: var(--green); color: white; }
+    .no-results { padding: 25px; color: var(--muted); text-align: center; }
+    .full-articles { padding: 50px 0 70px; border-top: 1px solid var(--border); }
+    .full-articles-heading { margin-bottom: 35px; text-align: center; }
+    .full-articles-heading h2 { color: var(--green); font-size: 30px; }
+    .full-article {
+      margin-bottom: 25px;
+      padding: 30px;
+      scroll-margin-top: 25px;
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      background: white;
+    }
+    .full-article h2 { margin: 12px 0; color: var(--green); font-size: 24px; line-height: 1.4; }
+    .full-article h3 { margin: 25px 0 10px; color: var(--green); font-size: 18px; }
+    .full-article p, .full-article li { color: #59634F; font-size: 15px; line-height: 1.85; }
+    .full-article ul, .full-article ol { padding-left: 22px; }
+    .article-tip {
+      margin: 20px 0;
+      padding: 16px 18px;
+      border-left: 4px solid var(--gold);
+      border-radius: 8px;
+      background: var(--green-light);
+      color: var(--green);
+      line-height: 1.7;
+    }
+    .article-back { display: inline-block; margin-top: 12px; color: #A18435; font-size: 14px; font-weight: 700; }
+    .blog-cta {
+      margin-bottom: 55px;
+      padding: 40px 25px;
+      border-radius: 18px;
+      background: var(--green);
+      color: white;
+      text-align: center;
+    }
+    .blog-cta h2 { margin-top: 0; color: white; }
+    .blog-cta p { color: #E4EBDD; line-height: 1.7; }
+    .blog-cta a {
+      display: inline-block;
+      margin-top: 12px;
+      padding: 13px 22px;
+      border-radius: 8px;
+      background: var(--gold);
+      color: white;
+      font-weight: 700;
+    }
+    .blog-footer { padding: 25px; background: white; color: var(--muted); font-size: 13px; text-align: center; }
+    .blog-footer a { color: var(--green); }
+    .blog-filter:focus-visible, .read-article:focus-visible, .article-back:focus-visible,
+    .blog-nav a:focus-visible, .blog-cta a:focus-visible {
+      outline: 3px solid var(--gold);
+      outline-offset: 3px;
+    }
+    @media (max-width: 700px) {
+      .blog-hero { padding-top: 50px; }
+      .blog-grid { grid-template-columns: 1fr; }
+      .blog-card-top { min-height: 155px; }
+      .full-article { padding: 22px; }
+      .blog-filters { gap: 8px; }
+      .blog-filter { padding: 10px 13px; font-size: 12px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .blog-card.selected { animation: none; box-shadow: 0 0 15px rgba(214, 182, 93, 0.5); }
+      html { scroll-behavior: auto; }
+    }
+  </style>
+</head>
+<body>
+  <header class="blog-header">
+    <div class="blog-container blog-nav">
+      <a href="index.html" class="blog-brand">BrandMyCareer</a>
+      <a href="index.html" class="back-home">← Back to Home</a>
+    </div>
+  </header>
+
+  <main class="blog-container">
+    <section class="blog-hero">
+      <span class="blog-label">BLOG &amp; RESOURCES</span>
+      <h1>Insights &amp; <span>Career Growth</span></h1>
+      <p>Practical career advice, professional branding strategies and job-search guidance to help you make informed career decisions and present your experience with confidence.</p>
+      <div class="blog-line"></div>
+    </section>
+
+    <section class="blog-tools" aria-label="Find articles">
+      <div class="blog-filters" aria-label="Filter articles">
+        <button class="blog-filter active" data-filter="all" type="button" aria-pressed="true">All Posts</button>
+        <button class="blog-filter" data-filter="resume" type="button" aria-pressed="false">Resume Optimization</button>
+        <button class="blog-filter" data-filter="linkedin" type="button" aria-pressed="false">LinkedIn Strategies</button>
+        <button class="blog-filter" data-filter="career" type="button" aria-pressed="false">Career Growth</button>
+        <button class="blog-filter" data-filter="job-search" type="button" aria-pressed="false">Job Search Tips</button>
+      </div>
+      <label class="blog-search">
+        <span aria-hidden="true">⌕</span>
+        <input type="search" id="blogSearch" placeholder="Search articles..." aria-label="Search articles">
+      </label>
+    </section>
+
+    <section class="blog-grid" id="blogGrid" aria-label="Career articles">
+      <article class="blog-card" data-category="resume">
+        <div class="blog-card-top">
+          <span class="blog-category">RESUME OPTIMIZATION</span>
+          <h2>How to Make Your CV More ATS-Friendly</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>CV Writing Guide</span><span>5 min read</span></div>
+          <p>Learn how to create a clear, relevant and readable CV that is easier for applicant tracking systems and recruiters to process.</p>
+          <a class="read-article" href="#ats-friendly-cv">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-category="linkedin">
+        <div class="blog-card-top">
+          <span class="blog-category">LINKEDIN STRATEGIES</span>
+          <h2>How to Write a Strong LinkedIn Headline</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>LinkedIn Guide</span><span>4 min read</span></div>
+          <p>Discover how to communicate your professional identity, strengths and career direction through your headline.</p>
+          <a class="read-article" href="#linkedin-headline">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-category="resume">
+        <div class="blog-card-top">
+          <span class="blog-category">RESUME OPTIMIZATION</span>
+          <h2>How to Highlight Achievements on Your CV</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>CV Writing Guide</span><span>5 min read</span></div>
+          <p>Learn how to communicate the value of your work instead of relying on a list of routine responsibilities.</p>
+          <a class="read-article" href="#cv-achievements">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-category="job-search">
+        <div class="blog-card-top">
+          <span class="blog-category">JOB SEARCH TIPS</span>
+          <h2>How to Tailor Your CV to a Job Description</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>Job Search Guide</span><span>6 min read</span></div>
+          <p>Find out how to identify the employer's requirements and connect them with your genuine experience.</p>
+          <a class="read-article" href="#tailor-your-cv">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-category="linkedin">
+        <div class="blog-card-top">
+          <span class="blog-category">LINKEDIN STRATEGIES</span>
+          <h2>Building a Professional LinkedIn Profile</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>LinkedIn Guide</span><span>5 min read</span></div>
+          <p>Explore the key sections of your LinkedIn profile and how to make them work together professionally.</p>
+          <a class="read-article" href="#linkedin-profile">Read Article →</a>
+        </div>
+      </article>
+
+      <article class="blog-card" data-category="career">
+        <div class="blog-card-top">
+          <span class="blog-category">CAREER GROWTH</span>
+          <h2>How to Explain Career Gaps Professionally</h2>
+        </div>
+        <div class="blog-card-body">
+          <div class="blog-meta"><span>Career Guide</span><span>4 min read</span></div>
+          <p>Learn how to discuss career breaks honestly while keeping the focus on your readiness and relevant strengths.</p>
+          <a class="read-article" href="#career-gaps">Read Article →</a>
+        </div>
+      </article>
+    </section>
+
+    <p class="no-results" id="noResults" hidden>No articles found. Try another search or category.</p>
+
+    <section class="full-articles" aria-labelledby="guides-heading">
+      <div class="full-articles-heading">
+        <span class="blog-label">LEARN SOMETHING NEW</span>
+        <h2 id="guides-heading">Explore Our Career Guides</h2>
+      </div>
+
+      <article class="full-article" id="ats-friendly-cv">
+        <span class="blog-category">RESUME OPTIMIZATION</span>
+        <h2>How to Make Your CV More ATS-Friendly</h2>
+        <p>When you apply for a job online, your CV may first be processed by an applicant tracking system (ATS). These systems help employers organise applications and identify information relevant to a vacancy. Understanding this process can help you prepare a clearer and more targeted CV.</p>
+        <h3>1. Use a clear and familiar structure</h3>
+        <p>Organise your CV into recognisable sections such as Professional Summary, Work Experience, Education and Skills. Use clear headings so that both recruiters and software can identify the information quickly.</p>
+        <h3>2. Choose a readable layout</h3>
+        <p>Avoid unnecessarily complicated layouts, decorative graphics and important information placed inside images. A simple, consistent structure is often easier to read and process.</p>
+        <h3>3. Use relevant keywords naturally</h3>
+        <p>Review the job description and identify the skills, qualifications and responsibilities that genuinely match your background. Include relevant wording naturally throughout your CV. Do not add skills you do not possess.</p>
+        <h3>4. Present your experience clearly</h3>
+        <p>Use concise bullet points to explain what you did, how you contributed and, where possible, what changed because of your work. Keep dates and job titles consistent.</p>
+        <div class="article-tip"><strong>Practical tip:</strong> Before submitting your CV, check that the document is readable, the contact details are correct and the content reflects the specific vacancy. No formatting method can guarantee that an employer's ATS will select an application.</div>
+        <p>A well-prepared CV combines relevant content, clear formatting and truthful information. The aim is to make your qualifications easy to understand, not to trick an applicant tracking system.</p>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+
+      <article class="full-article" id="linkedin-headline">
+        <span class="blog-category">LINKEDIN STRATEGIES</span>
+        <h2>How to Write a Strong LinkedIn Headline</h2>
+        <p>Your LinkedIn headline is one of the first things people notice when they visit your profile. It appears alongside your name in search results, comments and connection suggestions. A thoughtful headline can help people understand your professional direction.</p>
+        <h3>1. Identify your professional direction</h3>
+        <p>Start by deciding how you want to be recognised. You might be a graduate seeking an entry-level role, an experienced professional in a particular industry, or someone transitioning into a new career.</p>
+        <h3>2. Include relevant skills</h3>
+        <p>Select a few skills that genuinely reflect your experience and the roles you want to pursue. Avoid filling your headline with unrelated keywords.</p>
+        <h3>3. Explain the value you bring</h3>
+        <p>Where appropriate, briefly communicate the problems you can help solve or the work you are prepared to do. Keep the statement specific and credible.</p>
+        <h3>4. Keep it easy to understand</h3>
+        <p>Avoid unnecessary jargon and long strings of job titles. Your headline should make sense to a recruiter or professional who is seeing your profile for the first time.</p>
+        <div class="article-tip"><strong>Example:</strong> Graduate | Data Analysis Enthusiast | Excel &amp; Reporting | Seeking Entry-Level Opportunities. Use a headline like this only when it accurately reflects your current skills and career direction.</div>
+        <p>Your headline should support the rest of your profile. Make sure your About section and experience provide evidence for the professional identity you present.</p>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+
+      <article class="full-article" id="cv-achievements">
+        <span class="blog-category">RESUME OPTIMIZATION</span>
+        <h2>How to Highlight Achievements on Your CV</h2>
+        <p>A CV should do more than list the tasks you were assigned. It should also help an employer understand how you contributed to your team, organisation or customers. This is where achievement-focused writing becomes useful.</p>
+        <h3>1. Start with your responsibilities</h3>
+        <p>Think about the main activities you handled in each role. Consider customer support, administration, reporting, project coordination, sales, technical work or teamwork.</p>
+        <h3>2. Identify what you contributed</h3>
+        <p>Ask yourself what improved because of your work. Did you help organise a process, resolve customer issues, support a project, improve accuracy or meet an important deadline?</p>
+        <h3>3. Include evidence where available</h3>
+        <p>Numbers can make an achievement more specific when they are accurate and can be explained. Examples include genuine sales figures, project sizes, service volumes, time savings or quality improvements.</p>
+        <h3>4. Use a clear action-led statement</h3>
+        <p>Begin with an appropriate action verb, explain the task or contribution, and add the result where you can support it.</p>
+        <div class="article-tip"><strong>Illustrative example:</strong> Coordinated daily administrative records and improved the organisation of customer documentation. Replace this with your own responsibilities and verified results.</div>
+        <p>Never invent numbers or exaggerate your contribution. A credible achievement is more valuable than an impressive statement you cannot defend during an interview.</p>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+
+      <article class="full-article" id="tailor-your-cv">
+        <span class="blog-category">JOB SEARCH TIPS</span>
+        <h2>How to Tailor Your CV to a Job Description</h2>
+        <p>Sending exactly the same CV for every vacancy can make it difficult for employers to see why you are suitable for a particular role. Tailoring your CV means selecting and presenting relevant information for the opportunity.</p>
+        <h3>1. Read the full job description</h3>
+        <p>Identify the main responsibilities, essential qualifications, technical skills and personal qualities the employer is looking for.</p>
+        <h3>2. Compare the requirements with your experience</h3>
+        <p>Make a list of the requirements you can genuinely demonstrate through your work, education, volunteering, projects or other relevant experience.</p>
+        <h3>3. Adjust your professional summary</h3>
+        <p>Introduce yourself in a way that reflects the role. Highlight your most relevant experience and strengths without claiming qualifications or expertise you do not have.</p>
+        <h3>4. Prioritise relevant achievements</h3>
+        <p>Place the most relevant responsibilities and achievements where they are easy to find. Use terminology from the vacancy where it accurately describes your experience.</p>
+        <h3>5. Review before submitting</h3>
+        <p>Check the employer's instructions, document format, contact details and spelling. Make sure the final CV is consistent and easy to read.</p>
+        <div class="article-tip"><strong>Remember:</strong> Tailoring your CV is about relevance, not changing your employment history or pretending to have experience you do not possess.</div>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+
+      <article class="full-article" id="linkedin-profile">
+        <span class="blog-category">LINKEDIN STRATEGIES</span>
+        <h2>Building a Professional LinkedIn Profile</h2>
+        <p>LinkedIn can help you present your professional background, connect with people in your industry and discover career opportunities. A strong profile should tell a consistent story about your skills, experience and interests.</p>
+        <h3>1. Use a professional profile photo</h3>
+        <p>Choose a clear, current photograph with suitable lighting and a simple background. Aim for a friendly and professional appearance.</p>
+        <h3>2. Write a meaningful About section</h3>
+        <p>Explain your professional background, areas of interest, key strengths and the direction you want to take. Use natural language rather than a collection of keywords.</p>
+        <h3>3. Complete your Experience section</h3>
+        <p>Describe your responsibilities and contributions in a way that helps readers understand your work. Include relevant projects, internships or volunteer experience.</p>
+        <h3>4. Add relevant skills</h3>
+        <p>Select skills that match your actual abilities and professional goals. Where possible, support them with examples in your Experience or Projects sections.</p>
+        <h3>5. Stay professionally active</h3>
+        <p>Share useful insights, engage thoughtfully with relevant discussions and connect with people in your field. Consistency and genuine engagement are more useful than posting simply for attention.</p>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+
+      <article class="full-article" id="career-gaps">
+        <span class="blog-category">CAREER GROWTH</span>
+        <h2>How to Explain Career Gaps Professionally</h2>
+        <p>A career break does not automatically make someone an unsuitable candidate. People take time away from work for many reasons, including education, family responsibilities, relocation, personal projects or changes in career direction.</p>
+        <h3>1. Be honest and concise</h3>
+        <p>If you need to explain a career gap, provide a truthful and straightforward explanation. You do not need to share private details that are not relevant to the job.</p>
+        <h3>2. Highlight relevant activities</h3>
+        <p>If you completed training, worked on projects, volunteered or developed useful skills during the period, mention those activities where relevant and accurate.</p>
+        <h3>3. Bring attention back to your strengths</h3>
+        <p>Explain how your existing experience, skills and professional interests relate to the opportunity. Show that you understand the role and are prepared to contribute.</p>
+        <h3>4. Prepare a clear interview explanation</h3>
+        <p>Practise a short answer that explains the break, addresses your readiness to return and moves the conversation towards your suitability for the role.</p>
+        <div class="article-tip"><strong>Example approach:</strong> “I took time away from formal employment to focus on personal commitments. I am now ready to return and am looking forward to applying my previous experience in this role.” Adapt this only if it accurately describes your situation.</div>
+        <p>Your career history is more than a timeline. Focus on communicating your genuine strengths and the value you can bring to a new opportunity.</p>
+        <a class="article-back" href="#blogGrid">↑ Back to articles</a>
+      </article>
+    </section>
+
+    <section class="blog-cta">
+      <h2>Ready to Strengthen Your Career Profile?</h2>
+      <p>Put these insights into practice with professional CV writing and LinkedIn profile optimization support.</p>
+      <a href="index.html#book">Explore Our Services →</a>
+    </section>
+  </main>
+
+  <footer class="blog-footer">
+    <p>© 2026 BrandMyCareer. All rights reserved.</p>
+    <a href="index.html">Return to Homepage</a>
+  </footer>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const filterButtons = document.querySelectorAll(".blog-filter");
+      const searchInput = document.getElementById("blogSearch");
+      const cards = document.querySelectorAll(".blog-card");
+      const noResults = document.getElementById("noResults");
+      let selectedCategory = "all";
+
+      function filterArticles() {
+        const searchTerm = searchInput.value.toLowerCase().trim();
+        let visibleCount = 0;
+
+        cards.forEach(card => {
+          const categoryMatch =
+            selectedCategory === "all" || card.dataset.category === selectedCategory;
+          const searchMatch = card.textContent.toLowerCase().includes(searchTerm);
+          const visible = categoryMatch && searchMatch;
+
+          card.hidden = !visible;
+          if (visible) {
+            visibleCount++;
+          } else {
+            card.classList.remove("selected");
+          }
+        });
+
+        noResults.hidden = visibleCount !== 0;
+      }
+
+      filterButtons.forEach(button => {
+        button.addEventListener("click", function () {
+          selectedCategory = this.dataset.filter;
+          filterButtons.forEach(item => {
+            const active = item === this;
+            item.classList.toggle("active", active);
+            item.setAttribute("aria-pressed", String(active));
+          });
+          filterArticles();
+        });
+      });
+
+      searchInput.addEventListener("input", filterArticles);
+
+      cards.forEach(card => {
+        card.addEventListener("click", function (event) {
+          if (event.target.closest("a")) return;
+          cards.forEach(item => item.classList.remove("selected"));
+          this.classList.add("selected");
+        });
+      });
+    });
+  </script>
+</body>
+</html>
