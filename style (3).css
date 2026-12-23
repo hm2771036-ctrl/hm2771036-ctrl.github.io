@@ -213,6 +213,31 @@ nav {
 }
 
 
+
+
+/* Why Choose Section */
+.why-choose {
+  background: #E7F5DC;
+  border-radius: 18px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.why-choose .card {
+  background: #FFFFFF;
+  border: 1px solid #CFE1B9;
+  box-shadow: 0 2px 12px rgba(63, 75, 43, 0.12);
+}
+
+.why-choose .card h3 {
+  color: #3F4B2B;
+  margin-top: 0;
+}
+
+.why-choose .card p {
+  color: #26301A;
+}
+
 /* Hero Section */
 .hero {
   text-align: center;
