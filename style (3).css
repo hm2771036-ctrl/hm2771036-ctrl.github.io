@@ -1218,3 +1218,252 @@ body > header.wrap nav {
   .hero-sub { font-size: 1.15rem; }
   .grid { gap: 24px; }
 }
+
+/* Career Services */
+.career-services {
+  padding-top: 45px;
+  padding-bottom: 45px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.services-heading {
+  max-width: 750px;
+  margin: 0 auto 40px;
+  text-align: center;
+}
+
+.services-label {
+  display: inline-block;
+  margin-bottom: 15px;
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: #E7F5DC;
+  color: #3F4B2B;
+  font-size: 0.8rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+.services-heading .section-title {
+  margin-bottom: 12px;
+  color: #26301A;
+  font-size: 2.3rem;
+}
+
+.services-heading p {
+  color: #536044;
+  font-size: 1.05rem;
+  line-height: 1.7;
+}
+
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.service-card {
+  padding: 28px;
+  border: 1px solid #DCE5D3;
+  border-radius: 20px;
+  background: #FFFFFF;
+  box-shadow: 0 5px 18px rgba(63, 75, 43, 0.07);
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(63, 75, 43, 0.13);
+}
+
+.service-card.is-active,
+.service-card:focus,
+.service-card:focus-within {
+  border-color: #D6B65D;
+  box-shadow: 0 0 0 2px rgba(214, 182, 93, 0.35), 0 0 15px rgba(214, 182, 93, 0.3), 0 8px 25px rgba(63, 75, 43, 0.12);
+}
+
+.service-icon {
+  display: flex;
+  width: 65px;
+  height: 65px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 22px;
+  border-radius: 16px;
+  color: #FFFFFF;
+  box-shadow: 0 5px 12px rgba(0, 0, 0, 0.12);
+}
+
+.service-icon svg {
+  width: 28px;
+  height: 28px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+.resume-icon {
+  background: linear-gradient(135deg, #3F4B2B, #98A77C);
+}
+
+.linkedin-icon {
+  background: linear-gradient(135deg, #526B47, #98A77C);
+}
+
+.cover-icon {
+  background: linear-gradient(135deg, #806B3E, #C5A75D);
+}
+
+.graduate-icon {
+  background: linear-gradient(135deg, #64794B, #A6BA86);
+}
+
+.executive-icon {
+  background: linear-gradient(135deg, #354027, #71845A);
+}
+
+.application-icon {
+  background: linear-gradient(135deg, #92783F, #C9AD68);
+}
+
+.service-card h3 {
+  margin: 0 0 12px;
+  color: #26301A;
+  font-size: 1.25rem;
+}
+
+.service-description {
+  min-height: 55px;
+  margin-bottom: 25px;
+  color: #66715D;
+  font-size: 0.96rem;
+  line-height: 1.7;
+}
+
+.service-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #3F4B2B;
+  color: #FFFFFF;
+  font-weight: bold;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.service-button:hover {
+  background: #53663A;
+  color: #FFFFFF;
+}
+
+.service-button:focus-visible,
+.service-details summary:focus-visible {
+  outline: 3px solid #D6B65D;
+  outline-offset: 3px;
+}
+
+.service-button span {
+  font-size: 1.3rem;
+}
+
+.service-details {
+  margin-top: 22px;
+}
+
+.service-details summary {
+  padding: 5px;
+  color: #647052;
+  cursor: pointer;
+  list-style: none;
+  text-align: center;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.service-details summary::-webkit-details-marker {
+  display: none;
+}
+
+.service-details summary::before {
+  display: inline-block;
+  margin-right: 10px;
+  content: "⌄";
+  font-size: 1.2rem;
+  transition: transform 0.3s ease;
+}
+
+.service-details[open] summary::before {
+  transform: rotate(180deg);
+}
+
+.service-details summary:hover {
+  color: #3F4B2B;
+}
+
+.service-details ul {
+  margin-top: 18px;
+  padding: 18px 0 0 20px;
+  border-top: 1px solid #E7EDE1;
+}
+
+.service-details li {
+  margin-bottom: 12px;
+  color: #536044;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.service-details li::marker {
+  color: #98A77C;
+}
+
+@media (max-width: 900px) {
+  .services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .services-heading .section-title {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .career-services {
+    padding: 30px 15px;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .services-heading {
+    margin-bottom: 30px;
+  }
+
+  .services-heading .section-title {
+    font-size: 1.8rem;
+  }
+
+  .services-heading p {
+    font-size: 0.95rem;
+  }
+
+  .service-card {
+    padding: 25px;
+    border-radius: 18px;
+  }
+
+  .service-description {
+    min-height: 0;
+  }
+}
